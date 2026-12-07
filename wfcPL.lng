@@ -1,7 +1,7 @@
 // Autor: Helium, Artur Dudek, Lukasz Chojnacki, Adam Szkudlarek, Mirosław Żylewicz
-// Version: 6.41.0.0 (24.11.2026)
+// Version: 6.42.0.0 (07.12.2026)
 
-// General
+// Ogólne
 
 000 = Polski
 001 = Tak
@@ -73,7 +73,7 @@
 093 = Maksymalizuj
 094 = Zamknij
 
-// Tab items
+// Elementy menu głównego
 
 100 = Profile
 200 = Powiadomienia
@@ -82,7 +82,7 @@
 500 = Narzędzia
 600 = O programie
 
-// Profiles
+// Profile
 
 101 = Poziom filtrowania określa, które połączenia powinny być blokowane, a które dozwolone
 102 = Wysoki poziom filtrowania
@@ -99,7 +99,7 @@
 113 = po upływie
 114 = minut
 
-// Notifications
+// Powiadomienia
 
 201 = Poziom powiadomień określa, które z zablokowanych połączeń wychodzących zostaną wyświetlone użytkownikowi
 204 = Wyświetl powiadomienia
@@ -141,7 +141,7 @@
 250 = Konwertuj na małe litery
 251 = Konwertuj na DUŻE LITERY
 
-// Options
+// Opcje
 
 301 = Wybrane poniżej opcje zostaną zastosowane dla wszystkich lokalnych kont użytkowników na tym komputerze
 302 = Integracja z powłoką
@@ -166,8 +166,9 @@
 342 = Jasny
 343 = Ciemny
 344 = Użyj ustawień systemowych
+345 = Rozmiar czcionki
 
-// Rules
+// Reguły
 
 401 = Określ kierunek połączeń, dla których ma być zastosowana nowa reguła:
 402 = Wychodzące (zalecane)
@@ -192,7 +193,7 @@
 422 = Wybrany plik ma niewłaściwy format lub jest uszkodzony!
 423 = Przywrócenie reguł zalecanych przez WFC spowoduje ich ponowne utworzenie. Obecnie istniejące reguły pozostaną niezmienione. Czy chcesz kontynuować?
 
-// Security
+// Bezpieczeństwo
 
 450 = Bezpieczeństwo
 451 = Określ, które z poniższych rozszerzeń bezpieczeństwa, będą egzekwowane przez Malwarebytes Windows Firewall Control
@@ -216,7 +217,7 @@
 478 = Bezpieczny dostęp
 479 = Wymagaj podwyższenia uprawnień, aby uzyskać dostępu do zapisu. Pozostaw tę opcję włączoną, aby zwiększyć bezpieczeństwo lub wyłącz dla wygody.
 
-// Tools
+// Narzędzia
 
 501 = Użyj poniższych skrótów, aby uruchomić różne narzędzia systemowe
 502 = Zapora systemu Windows z zabezpieczeniami zaawansowanymi
@@ -231,7 +232,7 @@
 520 = Kopiuj...
 521 = Wszystkie
 
-// About
+// O programie
 
 601 = O programie
 602 = Sprawdź, czy jest dostępna nowa wersja
@@ -268,7 +269,7 @@
 696 = Uwzględniaj aktualizacje beta
 699 = Proces nadrzędny
 
-// Manage Rules
+// Zarządzanie regułami
 
 700 = ID procesu
 701 = Nazwa
@@ -370,7 +371,7 @@
 798 = Ostatnio dozwolone
 799 = Pokaż zduplikowane reguły
 
-// Notification Dialog
+// Okno powiadomień
 
 800 = Zablokowane połączenie wychodzące
 801 = Źródło
@@ -407,7 +408,7 @@
 860 = Nieważny
 861 = Właściciel użytkownika lokalnego
 
-// Validations
+// Weryfikacje
 
 920 = Wprowadź nazwę reguły
 921 = Spacje nie są dozwolone
@@ -429,7 +430,7 @@
 937 = Właściwość nie może zawierać znaku specjalnego |
 940 = Nie udało się połączyć z usługą Malwarebytes Windows Firewall Control
 
-// Uninstall
+// Odinstalowanie
 
 950 = Odinstaluj
 951 = Program zostanie usunięty z tego komputera. Proszę określić, co ma się stać z bieżącymi ustawieniami zapory systemu Windows:
